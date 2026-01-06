@@ -1,0 +1,68 @@
+[
+  {
+    "Id": 1,
+    "Nume": "ionescu",
+    "Parola": "admin123",
+    "Email": "ionescu@mail.com",
+    "Rol": "Administrator",
+    "Departament": "Logistica",
+    "NumarTelefon": null,
+    "Adresa": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 2,
+    "Nume": "vasile",
+    "Parola": "gest123",
+    "Email": "vasile@mail.com",
+    "Rol": "Administrator",
+    "Departament": "Monitorizare",
+    "NumarTelefon": null,
+    "Adresa": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 3,
+    "Nume": "popescu",
+    "Parola": "user123",
+    "Email": "popescu@mail.com",
+    "Rol": "Expeditor",
+    "Departament": null,
+    "NumarTelefon": "0721234567",
+    "Adresa": "Str. Maior 10",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 4,
+    "Nume": "silva",
+    "Parola": "user456",
+    "Email": "silva@mail.com",
+    "Rol": "Expeditor",
+    "Departament": null,
+    "NumarTelefon": "0729876543",
+    "Adresa": "Str. Mihai 20",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 5,
+    "Nume": "rares",
+    "Parola": "curier123",
+    "Email": "rares@mail.com",
+    "Rol": "Curier",
+    "Departament": null,
+    "NumarTelefon": "CJ-01-ABC",
+    "Adresa": null,
+    "CapacitateMaxima": 50
+  },
+  {
+    "Id": 6,
+    "Nume": "marian",
+    "Parola": "curier456",
+    "Email": "marian@mail.com",
+    "Rol": "Curier",
+    "Departament": null,
+    "NumarTelefon": "CJ-02-XYZ",
+    "Adresa": null,
+    "CapacitateMaxima": 60
+  }
+]

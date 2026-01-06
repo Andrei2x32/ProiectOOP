@@ -1,0 +1,20 @@
+[
+  {
+    "TipServicii": "Standard",
+    "GreutateMaxima": 30,
+    "Pret": 50,
+    "ZileLivrare": 3
+  },
+  {
+    "TipServicii": "Express",
+    "GreutateMaxima": 20,
+    "Pret": 100,
+    "ZileLivrare": 1
+  },
+  {
+    "TipServicii": "Fragil",
+    "GreutateMaxima": 15,
+    "Pret": 150,
+    "ZileLivrare": 2
+  }
+]

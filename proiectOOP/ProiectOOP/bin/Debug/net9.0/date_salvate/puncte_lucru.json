@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Nume": "Punct 1",
+    "Adresa": "Adresa punct 1",
+    "IdZona": 1,
+    "Telefon": "0721123456",
+    "TipPunct": "Ridicare",
+    "Activ": true
+  },
+  {
+    "Id": 2,
+    "Nume": "Punct 2",
+    "Adresa": "Adresa punct 2",
+    "IdZona": 2,
+    "Telefon": "0721987654",
+    "TipPunct": "Depozit",
+    "Activ": true
+  }
+]
