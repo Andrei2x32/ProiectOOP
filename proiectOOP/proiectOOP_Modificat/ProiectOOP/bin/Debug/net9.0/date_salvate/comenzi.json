@@ -1,0 +1,44 @@
+[
+  {
+    "Id": 1,
+    "IdExpeditor": 12,
+    "IdCurier": 9,
+    "AdresaPickup": "buc",
+    "AdresaLivrare": "tim",
+    "DescrierColet": "fragil",
+    "Greutate": 25,
+    "TipServicii": "Standard",
+    "Pret": 50,
+    "Status": 3,
+    "DataCreare": "2026-01-13T11:56:14.1807172+02:00",
+    "DataLivrare": "2026-01-13T12:01:53.1974289+02:00"
+  },
+  {
+    "Id": 2,
+    "IdExpeditor": 12,
+    "IdCurier": 9,
+    "AdresaPickup": "bucuresti",
+    "AdresaLivrare": "Mosnita",
+    "DescrierColet": "fragil",
+    "Greutate": 5,
+    "TipServicii": "Standard",
+    "Pret": 50,
+    "Status": 2,
+    "DataCreare": "2026-01-13T11:57:25.6382526+02:00",
+    "DataLivrare": null
+  },
+  {
+    "Id": 3,
+    "IdExpeditor": 14,
+    "IdCurier": 9,
+    "AdresaPickup": "Remetea",
+    "AdresaLivrare": "Drobeta",
+    "DescrierColet": "fragil",
+    "Greutate": 4,
+    "TipServicii": "Express",
+    "Pret": 100,
+    "Status": 1,
+    "DataCreare": "2026-01-13T13:49:07.3230528+02:00",
+    "DataLivrare": null
+  }
+]

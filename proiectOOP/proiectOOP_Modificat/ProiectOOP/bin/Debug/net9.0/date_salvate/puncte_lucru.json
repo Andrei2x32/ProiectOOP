@@ -1,0 +1,26 @@
+[
+  {
+    "Id": 1,
+    "Nume": "Punct 1",
+    "Adresa": "Adresa punct 1",
+    "IdZona": 1,
+    "TipPunct": "Ridicare",
+    "Activ": true
+  },
+  {
+    "Id": 2,
+    "Nume": "Punct 2",
+    "Adresa": "Adresa punct 2",
+    "IdZona": 2,
+    "TipPunct": "Depozit",
+    "Activ": true
+  },
+  {
+    "Id": 3,
+    "Nume": "3",
+    "Adresa": "amsterdam 34",
+    "IdZona": 3,
+    "TipPunct": "Amandoua",
+    "Activ": true
+  }
+]

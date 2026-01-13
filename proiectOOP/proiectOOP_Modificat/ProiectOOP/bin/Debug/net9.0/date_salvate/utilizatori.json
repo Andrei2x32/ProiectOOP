@@ -1,0 +1,128 @@
+[
+  {
+    "Id": 1,
+    "Nume": "ionescu",
+    "Parola": "admin123",
+    "Email": "ionescu@mail.com",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 2,
+    "Nume": "vasile",
+    "Parola": "gest123",
+    "Email": "vasile@mail.com",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 3,
+    "Nume": "popescu",
+    "Parola": "user123",
+    "Email": "popescu@mail.com",
+    "Rol": "Expeditor",
+    "NumarTelefon": "0721234567",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 4,
+    "Nume": "silva",
+    "Parola": "user456",
+    "Email": "silva@mail.com",
+    "Rol": "Expeditor",
+    "NumarTelefon": "0729876543",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 5,
+    "Nume": "rares",
+    "Parola": "curier123",
+    "Email": "rares@mail.com",
+    "Rol": "Curier",
+    "NumarTelefon": "CJ-01-ABC",
+    "CapacitateMaxima": 50
+  },
+  {
+    "Id": 6,
+    "Nume": "marian",
+    "Parola": "curier456",
+    "Email": "marian@mail.com",
+    "Rol": "Curier",
+    "NumarTelefon": "CJ-02-XYZ",
+    "CapacitateMaxima": 60
+  },
+  {
+    "Id": 7,
+    "Nume": "Andrei",
+    "Parola": "Andrei20!5",
+    "Email": "andrei@gmail.com",
+    "Rol": "Expeditor",
+    "NumarTelefon": "0773929914",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 8,
+    "Nume": "Ion",
+    "Parola": "Ion123",
+    "Email": "ion@gmail.com",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 9,
+    "Nume": "Gelu",
+    "Parola": "Gelu123",
+    "Email": "gelu@gmail.com",
+    "Rol": "Curier",
+    "NumarTelefon": "TM-25-RGG",
+    "CapacitateMaxima": 296
+  },
+  {
+    "Id": 10,
+    "Nume": "Admin",
+    "Parola": "Admin123",
+    "Email": "admin@gmail.com",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 11,
+    "Nume": "adminn",
+    "Parola": "admin123",
+    "Email": "admin@gmail.com",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 12,
+    "Nume": "ion",
+    "Parola": "ion123",
+    "Email": "ion@",
+    "Rol": "Expeditor",
+    "NumarTelefon": "0773929914",
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 13,
+    "Nume": "carla",
+    "Parola": "carla123",
+    "Email": "carla@",
+    "Rol": "Administrator",
+    "NumarTelefon": null,
+    "CapacitateMaxima": null
+  },
+  {
+    "Id": 14,
+    "Nume": "razvan",
+    "Parola": "razvan123",
+    "Email": "razvan@gmail.com",
+    "Rol": "Expeditor",
+    "NumarTelefon": "0770148121",
+    "CapacitateMaxima": null
+  }
+]

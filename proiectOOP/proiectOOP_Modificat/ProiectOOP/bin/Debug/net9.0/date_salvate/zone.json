@@ -1,0 +1,20 @@
+[
+  {
+    "Id": 1,
+    "Nume": "Zona 1",
+    "Descriere": "Descriere zona 1",
+    "Activa": true
+  },
+  {
+    "Id": 2,
+    "Nume": "Zona 2",
+    "Descriere": "Descriere zona 2",
+    "Activa": true
+  },
+  {
+    "Id": 3,
+    "Nume": "Mosnita",
+    "Descriere": "punct pickup",
+    "Activa": true
+  }
+]

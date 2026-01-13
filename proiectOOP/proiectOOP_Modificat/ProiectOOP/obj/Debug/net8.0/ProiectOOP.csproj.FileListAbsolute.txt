@@ -1,0 +1,14 @@
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\bin\Debug\net8.0\ProiectOOP.exe
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\bin\Debug\net8.0\ProiectOOP.deps.json
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\bin\Debug\net8.0\ProiectOOP.runtimeconfig.json
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\bin\Debug\net8.0\ProiectOOP.dll
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\bin\Debug\net8.0\ProiectOOP.pdb
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.AssemblyInfoInputs.cache
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.AssemblyInfo.cs
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.csproj.CoreCompileInputs.cache
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.dll
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\refint\ProiectOOP.dll
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.pdb
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ProiectOOP.genruntimeconfig.cache
+C:\Users\sorin\RiderProjects\proiectOOP\ProiectOOP\obj\Debug\net8.0\ref\ProiectOOP.dll
